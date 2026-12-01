@@ -1,0 +1,10 @@
+KPI_Code,KPI,Unit,Value
+TOTAL_WON_REVENUE,Total Won Revenue,USD,258540.48
+WON_DEALS,Won Deals,Deals,71.0
+CLOSED_DEALS,Closed Deals,Deals,117.0
+WIN_RATE,Win Rate,%,60.68
+AVERAGE_WON_DEAL_VALUE,Average Won Deal Value,USD,3693.44
+AVERAGE_SALES_CYCLE,Average Sales Cycle,Days,22.65
+TOTAL_RECORDED_EXPENSES,Total Recorded Expenses,USD,141103.78
+PROJECT_COMPLETION_RATE,Project Completion Rate,%,34.67
+AVERAGE_TEAM_SIZE,Average Team Size,People,4.64
